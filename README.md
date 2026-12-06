@@ -15,7 +15,6 @@ Programmer and IT student focused on building practical solutions and continuous
 * 🔫 **[GrowAGun](https://github.com/ManuYT-dev/GrowAGun)** — A low-poly weapon cultivation and management game built in Unity (C#), featuring custom UI systems and a progression loop.
 * 🖨️ **[py-impose](https://github.com/ManuYT-dev/py-impose)** — A Python library for PDF imposition, resizing, and tiling, published on [PyPI](https://pypi.org/project/py-impose/) (`pip install py-impose`).
 * 🏴‍☠️ **[HotlinePork](https://github.com/ManuYT-dev/HotlinePork)** — A fast-paced top-down shooter built in Python for a school project, with a custom achievement system.
-* 💬 **[PeerCord](https://github.com/ManuYT-dev/PeerCord)** — A decentralized, serverless P2P communication platform inspired by Discord.
 * 🖥️ **[Drop2Print](https://github.com/ManuYT-dev/Drop2Print)** — An automated Flask-based file pipeline for print shops, syncing uploads straight to production machines.
 
 ## 🛠️ Languages & Tools
